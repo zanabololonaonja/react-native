@@ -6,6 +6,10 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
+
+
+// lancer mysql: mysql -u root -p
+
 // ===================== CONFIGURATION BASE DE DONNÉES =====================
 const db = mysql.createConnection({
   host: 'localhost',
